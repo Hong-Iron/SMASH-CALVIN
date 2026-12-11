@@ -1,0 +1,34 @@
+{
+ "region": "경기 용인시 기흥구 마북동",
+ "nameEn": "Calvin University",
+ "added": "2026-12-11",
+ "rank": 343,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "DANKOOK",
+   "campus": "단국대학교 죽전캠퍼스",
+   "km": 1.6
+  },
+  {
+   "code": "KANGNAM",
+   "campus": "강남대학교",
+   "km": 3.3
+  },
+  {
+   "code": "LUTHER",
+   "campus": "루터대학교",
+   "km": 4.7
+  },
+  {
+   "code": "AJOU",
+   "campus": "아주대학교",
+   "km": 7.7
+  },
+  {
+   "code": "KHU-GLOBAL",
+   "campus": "경희대학교 국제캠퍼스",
+   "km": 8.0
+  }
+ ]
+}
